@@ -4,15 +4,15 @@
 #
 #    pip-compile --no-index common-requirements.in
 #
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via fastapi
 annotated-types==0.8.0
     # via pydantic
-anyio==4.15.1
+anyio==4.16.0
     # via starlette
 argon2-cffi==25.1.0
     # via minio
-argon2-cffi-bindings==26.1.0
+argon2-cffi-bindings==26.2.0
     # via argon2-cffi
 asgiref==3.13.0
     # via opentelemetry-instrumentation-asgi
@@ -22,21 +22,21 @@ botocore==1.39.17
     # via
     #   boto3
     #   s3transfer
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   minio
     #   requests
 cffi==2.1.1
     # via argon2-cffi-bindings
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via uvicorn
 fastapi==0.136.3
     # via -r mini-requirements.in
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-grpcio==1.85.0
+grpcio==1.86.0
     # via opentelemetry-exporter-otlp-proto-grpc
 h11==0.16.0
     # via uvicorn
@@ -54,7 +54,7 @@ numpy==1.26.4
     # via
     #   -r common-requirements.in
     #   pandas
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   -r common-requirements.in
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -64,45 +64,45 @@ opentelemetry-api==1.45.1
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.66b1
+opentelemetry-exporter-otlp-common==0.66b2
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.45.1
+opentelemetry-exporter-otlp-proto-common==1.45.2
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.45.1
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
     # via -r common-requirements.in
-opentelemetry-instrumentation==0.66b1
+opentelemetry-instrumentation==0.66b2
     # via
     #   -r common-requirements.in
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
-opentelemetry-instrumentation-asgi==0.66b1
+opentelemetry-instrumentation-asgi==0.66b2
     # via opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-fastapi==0.66b1
+opentelemetry-instrumentation-fastapi==0.66b2
     # via -r common-requirements.in
-opentelemetry-instrumentation-logging==0.66b1
+opentelemetry-instrumentation-logging==0.66b2
     # via -r common-requirements.in
-opentelemetry-proto==1.45.1
+opentelemetry-proto==1.45.2
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.45.1
+opentelemetry-sdk==1.45.2
     # via
     #   -r common-requirements.in
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.66b1
+opentelemetry-semantic-conventions==0.66b2
     # via
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
-opentelemetry-util-http==0.66b1
+opentelemetry-util-http==0.66b2
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-packaging==26.3
+packaging==26.4
     # via opentelemetry-instrumentation
 pandas==1.5.3
     # via -r common-requirements.in
@@ -116,19 +116,19 @@ psycopg2-binary==2.9.13
     # via -r common-requirements.in
 pycparser==3.12
     # via cffi
-pycryptodome==4.2.0
+pycryptodome==4.7.0
     # via minio
-pydantic==2.14.1
+pydantic==2.14.4
     # via
     #   -r mini-requirements.in
     #   fastapi
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via pydantic
 python-dateutil==2.9.0.post0
     # via
     #   botocore
     #   pandas
-pytz==2026.5
+pytz==2026.6
     # via pandas
 requests==2.34.2
     # via -r mini-requirements.in
@@ -136,7 +136,7 @@ s3transfer==0.13.1
     # via boto3
 six==1.17.0
     # via python-dateutil
-sqlalchemy==1.4.52
+sqlalchemy==1.4.54
     # via -r common-requirements.in
 starlette==1.10.0
     # via fastapi
@@ -154,7 +154,7 @@ typing-extensions==4.16.0
     #   pydantic-core
     #   starlette
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
@@ -163,7 +163,7 @@ urllib3==2.8.0
     #   botocore
     #   minio
     #   requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via -r mini-requirements.in
-wrapt==2.5.1
+wrapt==2.5.2
     # via opentelemetry-instrumentation
