@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=requirements.txt requirements/requirements.in
 #
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via
     #   -r requirements/common-requirements.txt
     #   fastapi
@@ -12,7 +12,7 @@ annotated-types==0.8.0
     # via
     #   -r requirements/common-requirements.txt
     #   pydantic
-anyio==4.15.1
+anyio==4.16.0
     # via
     #   -r requirements/common-requirements.txt
     #   httpx
@@ -21,7 +21,7 @@ argon2-cffi==25.1.0
     # via
     #   -r requirements/common-requirements.txt
     #   minio
-argon2-cffi-bindings==26.1.0
+argon2-cffi-bindings==26.2.0
     # via
     #   -r requirements/common-requirements.txt
     #   argon2-cffi
@@ -36,7 +36,7 @@ botocore==1.39.17
     #   -r requirements/common-requirements.txt
     #   boto3
     #   s3transfer
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements/common-requirements.txt
     #   httpcore
@@ -47,11 +47,11 @@ cffi==2.1.1
     # via
     #   -r requirements/common-requirements.txt
     #   argon2-cffi-bindings
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements/common-requirements.txt
     #   requests
-click==8.5.0
+click==8.5.1
     # via
     #   -r requirements/common-requirements.txt
     #   uvicorn
@@ -63,13 +63,13 @@ googleapis-common-protos==1.76.0
     #   opentelemetry-exporter-otlp-proto-grpc
 greenlet==3.5.6
     # via sqlalchemy
-grpcio==1.85.0
+grpcio==1.86.0
     # via
     #   -r requirements/common-requirements.txt
     #   grpcio-tools
     #   opentelemetry-exporter-otlp-proto-grpc
     #   qdrant-client
-grpcio-tools==1.85.0
+grpcio-tools==1.86.0
     # via qdrant-client
 h11==0.16.0
     # via
@@ -82,7 +82,7 @@ hpack==4.2.0
     # via h2
 httpcore==1.0.9
     # via httpx
-httpx[http2]==0.28.1
+httpx[http2]==0.29.0
     # via qdrant-client
 hyperframe==6.1.0
     # via h2
@@ -105,7 +105,7 @@ numpy==1.26.4
     #   pandas
     #   qdrant-client
     #   scipy
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -115,41 +115,41 @@ opentelemetry-api==1.45.1
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.66b1
+opentelemetry-exporter-otlp-common==0.66b2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.45.1
+opentelemetry-exporter-otlp-proto-common==1.45.2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.45.1
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
     # via -r requirements/common-requirements.txt
-opentelemetry-instrumentation==0.66b1
+opentelemetry-instrumentation==0.66b2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
-opentelemetry-instrumentation-asgi==0.66b1
+opentelemetry-instrumentation-asgi==0.66b2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-fastapi==0.66b1
+opentelemetry-instrumentation-fastapi==0.66b2
     # via -r requirements/common-requirements.txt
-opentelemetry-instrumentation-logging==0.66b1
+opentelemetry-instrumentation-logging==0.66b2
     # via -r requirements/common-requirements.txt
-opentelemetry-proto==1.45.1
+opentelemetry-proto==1.45.2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.45.1
+opentelemetry-sdk==1.45.2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.66b1
+opentelemetry-semantic-conventions==0.66b2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation
@@ -157,12 +157,12 @@ opentelemetry-semantic-conventions==0.66b1
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
-opentelemetry-util-http==0.66b1
+opentelemetry-util-http==0.66b2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-packaging==26.3
+packaging==26.4
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation
@@ -184,16 +184,16 @@ pycparser==3.12
     # via
     #   -r requirements/common-requirements.txt
     #   cffi
-pycryptodome==4.2.0
+pycryptodome==4.7.0
     # via
     #   -r requirements/common-requirements.txt
     #   minio
-pydantic==2.14.1
+pydantic==2.14.4
     # via
     #   -r requirements/common-requirements.txt
     #   fastapi
     #   qdrant-client
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via
     #   -r requirements/common-requirements.txt
     #   pydantic
@@ -202,7 +202,7 @@ python-dateutil==2.9.0.post0
     #   -r requirements/common-requirements.txt
     #   botocore
     #   pandas
-pytz==2026.5
+pytz==2026.6
     # via
     #   -r requirements/common-requirements.txt
     #   pandas
@@ -220,7 +220,7 @@ six==1.17.0
     # via
     #   -r requirements/common-requirements.txt
     #   python-dateutil
-sqlalchemy==1.4.52
+sqlalchemy==1.4.54
     # via -r requirements/common-requirements.txt
 starlette==1.10.0
     # via
@@ -241,7 +241,7 @@ typing-extensions==4.16.0
     #   pydantic-core
     #   starlette
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via
     #   -r requirements/common-requirements.txt
     #   fastapi
@@ -253,12 +253,9 @@ urllib3==2.8.0
     #   minio
     #   qdrant-client
     #   requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via -r requirements/common-requirements.txt
-wrapt==2.5.1
+wrapt==2.5.2
     # via
     #   -r requirements/common-requirements.txt
     #   opentelemetry-instrumentation
-
-# The following packages are considered to be unsafe in a requirements file:
-# setuptools
